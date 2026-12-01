@@ -129,3 +129,12 @@
 本次只盘点课堂范围。新增 vl/VW_04_Mo_Lueckentext.pdf（第7讲，I/D、DT1、PDT1、频率响应）及 vl/VW_04_Di_Lueckentext.pdf（第8讲，Totzeit、Padé、非最小相位、稳定性及 Bode 图反推传递函数）。第3周第5–6讲缺原件，范围待核。既有带做断点仍为 **1.3**，Fourier/Laplace 未系统带学。
 
 记录：[前四周讲义范围盘点](sessions/2026-11-13-1601-前四周讲义范围盘点.md)。
+
+## 2026-12-01 收工：VW 03–06 与 VRUe 归档、命名更正
+
+- 新增 `vl`：`VW_03_Mo`（14 页，Vorlesung 05）、`VW_03_Di`（21 页，Vorlesung 06）、`VW_04_Mo_ausgefuellt`（14 页，Vorlesung 07）、`VW_04_Di_ausgefuellt`（19 页，Vorlesung 08）、`VW_05_Mo`（10 页，Vorlesung 09）、`VW_05_Di`（15 页，Vorlesung 10）、`VW_06_Mo`（10 页，Vorlesung 11）、`VW_06_Di`（17 页，Vorlesung 12）。
+- 新增 `ue`：`VRUe_03_Lueckentext_VRUe02`（13 页）、`VRUe_03_Lueckentext_VRUe03`（8 页）、`VRUe_04_ausgefuellt_Mitschrift`（9 页）、`VRUe_05_Lueckentext`（10 页）。
+- 命名更正：原 `VRUe_03_Lueckentext.pdf` 内容实为 Vorrechenübung 02，`_2` 才是 03，按内容补编号；`VW_01_Di_..._26_27` 与 `VW_04_*` 的 (1) 版本为手写填写版，统一改名 `_ausgefuellt`，与空白版成对保留，不是重复。
+- 讲义现覆盖 Vorlesung 02–12；VRUe 01 缺，用户决定不再追。`VW_01` 标题页写 Vorlesung 01、页脚写 02，第一讲是否单独存在仍待核。
+- 无教学，掌握度不变：仍停在指定 9 题的 1.3，Fourier/Laplace 未系统带学。
+- 记录：[VW03至06与VRUe归档改名](sessions/2026-12-01-1735-VW03至06与VRUe归档改名.md)。

@@ -159,3 +159,12 @@ HU2停在2.3(c)，从左右位移方向继续。完整记录见handoff/sessions/
 本学期 TUCaN 列 Debora Clever 和 Stephan Rinderknecht；IRM 公开考试说明只允许自带不可编程计算器，随卷公式表待确认。新增手写 Selbsttest 42 页至 ue；MM1 Anki 共 240 张，已初筛题面，原包仍在 Downloads。课件与旧题对照、作答和文件见 [本轮记录](sessions/2026-11-16-1427-轴支承传动与楔块自锁.md)。
 
 **下次从第 43 页恒定/变化传动比继续，接第 44 页形状啮合与运动准确性。** 用户要求先教学、加快节奏、逐个解释全部符号。HU2 仍停 2.3(c)，第二章旧缺项保留。
+
+## 2026-12-01 收工：第 4 章 Aktorik 与 Übung 归档
+
+- 新增 `vl/MMI_Kap.4_Aktoren IRM ohne Antworten.pdf`（232 页）：4.1 Struktur/Funktionen、4.2 机电执行器（磁場、Reluktanz、Elektromagnet、Schrittmotor、Tauchspule、DC/BLDC、Synchron/Asynchron）、4.3 流体执行器、4.4 非常规执行器。
+- 新增 `ue`：`MM_1_GUe_1_Aufgabenstellung_v2026.pdf`（18 页，WS 26/27，Blue Cow Flugtag + Matlab/Simulink 入门）、`MM1_GUe_2_Aufgabenstellung_v2022.pdf`（10 页，WS 22/23，Magnetventil 建模）、`GUe_1_Nachname_Matrikelnummer_Matlab.mlx`（Live Script 模板）。
+- Kap.0 第 15 页列出官方 8 章：1 Moderne Lehre、2 Systemmodellierung、3 Mechanische Komponenten、4 Aktorik、5 Sensorik、6 Steuerung und Regelung、7 Systemintegration、8 Entwicklung mechatronischer Systeme。现有 0–4，5–8 属尚未讲到。
+- `GUe_2_v2022` 为旧学期练习，仅作额外参考，非本学期布置。
+- 无教学，掌握度不变：仍停第 43 页，HU2 停 2.3(c)，第 4 章仅归档未教；本机仍未装 MATLAB/Simulink。
+- 记录：[第4章Aktorik与GUe归档](sessions/2026-12-01-1735-第4章Aktorik与GUe归档.md)。

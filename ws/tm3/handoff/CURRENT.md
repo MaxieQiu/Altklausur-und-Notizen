@@ -194,3 +194,12 @@
 Übung 3 第8页 V3-3(a)–(c) 已完成。用户正确计算相对速度、相对加速度与牵连双叉乘、判断固定盘心和恒角速度对应删项、合成绝对加速度。Coriolis 负号经提示修正，双弹簧同向恢复力经实物解释后写对，整题未独立验证。公式表第3–4页、题图第8页、答案第17页已核对。下次从 **G3-1** 开始，换题检查 Coriolis 与随动原点；V2-3(d) 和讲义2.7保留。
 
 记录：[V3-3偏置直轨与双弹簧](sessions/2026-11-13-1601-V3-3偏置直轨与双弹簧.md)。
+
+## 2026-12-01 收工：第 5、6 章与两处 Ergänzung 补齐
+
+- 新增 `vl`：Kapitel 5（48 页）、Kapitel 6（36 页）、Kapitel 4 – Ergänzung Raketengleichung（11 页）、Kapitel 6 – Ergänzung 1（6 页）。
+- **两处编号断口已补齐**：Kapitel 2 – Ergänzung 2（Addition von Winkelgeschwindigkeiten，正文引用 3 次）、Kapitel 6 – Ergänzung 2（Stoßberechnung bei Starrkörpern）。
+- 新增 `ue`：Übung 3 题解（33 页）、Übung 4 题解（21 页）、VÜ5 题解（11 页），均为含题目的题解。Übung 1/2 题解为 WS 25/26 旧版，用户确认 1、2 已做过，不再追。
+- 讲义现为 Kapitel 0–6 + 5 份 Ergänzung，无编号断口；Kapitel 7（Analytische Mechanik）、8（Schwingungen）属尚未讲到。
+- 无教学，覆盖与掌握不变：讲义仍记至 2.7，Kapitel 3–6 未教；练习待从 G3-1、V2-3(d) 接。
+- 记录：[第5第6章与两处Ergänzung补齐](sessions/2026-12-01-1735-第5第6章与两处Ergänzung补齐.md)。
