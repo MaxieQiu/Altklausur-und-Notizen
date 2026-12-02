@@ -4,7 +4,7 @@
 
 **产物仍写入现有结构。** 不新建 `teach` 的 HTML 工作区（`MISSION.md`、`lessons/*.html`、`learning-records/` 等）。技能里的 lesson 与 learning record 落到课程 `notes/*.md` 和 `handoff/sessions/*.md`；mission 取课程 `handoff/CURRENT.md` 的课程目标与考试要求，resources 取 `vl/`、`ue/` 与 CURRENT 的资料清单。
 
-**技能未覆盖处沿用项目偏好**：德语术语优先、每条公式逐符号说明、公式表符号、原题条件先行、机械计算代算。
+**技能未覆盖处沿用项目偏好**：德语术语优先、每条公式逐符号说明、代入数值逐项标明对应物理量、公式表符号、原题条件先行、机械计算代算。
 
 ## 每轮怎么选技能
 
