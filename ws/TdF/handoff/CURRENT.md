@@ -231,3 +231,15 @@
 - 无教学，断点不变：仍为 **3.2.5 第 2 页分类表**（Welche Werkstoffklasse … ruhende und dynamische Belastungen?），掌握度不提高。
 - 考试时间 2027-03-01 08:00–10:00 不变。
 - 记录：[4.4至4.9讲席归档](sessions/2026-12-01-1735-4.4至4.9讲席归档.md)。
+
+## 2026-12-05 收工：全考料通读与烧结/增材/铸造 C1–C2 真题驱动学习
+
+- **教学方式升级**：用户明确否定 PPT 流水账，确立 **「全套考试资料驱动 + 一次 1 小块 + 展示原题原图 + 考场最短德语词根 + 现讲现考」** 节奏。
+- **全考料通读**：已完整通读全部 6 份独立考试资料（官方 `Musterlösung` 40 分样题 + `18/19`、`21/22`、`22/23` 两版、`SoSe 25`），提炼六大真题板块（A 增材 / B 粉末冶金 / C 铸造 / D 摩擦与成形基础 / E 成形工艺与压力机 / F 企业成本）。
+- **本轮推进与当场作答证据（均非间隔无提示掌握）**：
+  - **3.2.5 收尾**（第 2–6 页）：查表答对 `SINT-E/F/G`；`Sinterplattieren` 二次烧结作用已纠偏为原子扩散焊牢界面与去应力（非压实孔隙）。
+  - **模块 A（3.3 增材）**：通读 26 页；拆小步当场答对 Muster 2f/2g（粉态熔融/粘结剂、液态光聚合/喷液滴、$z$ 轴堆叠）及 SoSe 25 模型找错 3 项（`Bohrung`、`Fase`、`Stufeneffekt / Orientierung ändern`）；激光熔覆 2 优点仅讲未测。
+  - **模块 B（3.2 粉末冶金剩余真题，官方 Aufgabe 2 清零）**：答对三磨机、`Gemischtlegieren`、`Pressbarkeit = ρ/p`、`oben höher`、`isostatisches Pressen`、冲击韧性下凹曲线与 `dynamisch`；纠偏单向压制主因是**模壁摩擦**（`Reibung an der Wand`）。
+  - **模块 C（3.1 铸造，完成 C1 + C2）**：C1 答对 `Lunker = Erstarrungsschwindung`、`Formguss` 三子类、Chvorinov 计算 $V=4, A=16, t=2\,\text{h}$ 与长方体先凝固（已纠偏理由为**球表面积最小**，补提 `feste Schwindung` 与 `Strangguss`）；C2 经展示原题图 `muster-02.png` 与跷跷板重讲后一次答对 `MK 80/20`、`Schmelze 25% A / 75% B` 及液相质量分数 `20/55 = 4/11`。
+- **下一步入口**：先 1 分钟复测易错点（球表面积 + 模壁摩擦），接着推进 **C3（铸型标图 Muster 1e + 铸件设计改错/Huver 圆法 + 凝固组织）$\rightarrow$ C4（铸铁/伴随元素/DIN 代号）$\rightarrow$ 模块 D/E（摩擦学与成形真题）**。
+- 记录：[烧结增材与铸造C1C2真题驱动学习](sessions/2026-12-05-0427-烧结增材与铸造C1C2真题驱动学习.md)。
