@@ -243,3 +243,15 @@
   - **模块 C（3.1 铸造，完成 C1 + C2）**：C1 答对 `Lunker = Erstarrungsschwindung`、`Formguss` 三子类、Chvorinov 计算 $V=4, A=16, t=2\,\text{h}$ 与长方体先凝固（已纠偏理由为**球表面积最小**，补提 `feste Schwindung` 与 `Strangguss`）；C2 经展示原题图 `muster-02.png` 与跷跷板重讲后一次答对 `MK 80/20`、`Schmelze 25% A / 75% B` 及液相质量分数 `20/55 = 4/11`。
 - **下一步入口**：先 1 分钟复测易错点（球表面积 + 模壁摩擦），接着推进 **C3（铸型标图 Muster 1e + 铸件设计改错/Huver 圆法 + 凝固组织）$\rightarrow$ C4（铸铁/伴随元素/DIN 代号）$\rightarrow$ 模块 D/E（摩擦学与成形真题）**。
 - 记录：[烧结增材与铸造C1C2真题驱动学习](sessions/2026-12-05-0427-烧结增材与铸造C1C2真题驱动学习.md)。
+
+## 2026-12-06 收工：铸造 C3 收尾与真题 + Anki 结合快考
+
+- **教学偏好升级**：用户询问是否结合 Anki 卡片提问，确认自 C3-3 起所有小块均实行 **「真题 + 经 2026 课件排雷的 Anki 原卡 + 图示先行 + 最短德语词根」** 合测（已排雷 Anki 错卡 `1605652918848` 对 `endogen` 的错误描述）。
+- **本轮推进与作答证据**：
+  - **跨天复测**：Chvorinov 球表面积最小（`Quader` 先凝固）**复测通过 ✅**；单向压制密度不均主因再次滑回 `Reibung zwischen Pulver`，已纠偏强化 **`Wandreibung`**（模壁摩擦，仍待再测）。
+  - **C3-1 铸型标图（Muster 1e，`3.1.6` 第 21 页）**：理解滤渣功能，但 A/B/C 顺序未对上图位且 `Schlackenlauf` 漏 `l`；已纠偏 `A = Speiser (offen)`、`B = Eingusstümpel`、`C = Schlackenlauf`（`hält Schlacke zurück durch Querschnittsänderung`）。
+  - **C3-2 铸件设计改错 + Heuvers 圆法（WiSe 21/22，`3.1.3`）**：答对 `Radien`、十字改双 T、冒口放厚块（最大内切圆）上方；Stelle 1 误判为受压不受拉，已纠偏为 `Teilfuge` + 90° 竖壁应识 **`Aushebeschräge`**。
+  - **C3-3 凝固组织与 Hall-Petch（WiSe 18/19 & 21/22 + Anki 原卡，`3.1.2` 第 26–30 页）**：当场全对三层组织（`feinkristalline / Stengelkristalle / grobkristalline Zone`）及中间层 `exogen`、右图 `Kurve A = Feinkorn`（薄壁 $R_e$ 更高）、`globular` 各向同性与 `dendritisch` 易空洞强度差（提醒拼写 `dendritisch`）。
+- **掌握度口径**：除 Chvorinov 球表面积经一次跨天复测外，C3-1/C3-2/C3-3 均为当场过关，尚非稳定独立掌握。
+- **下一步入口**：先 1 分钟复测 3 个易错点（`Wandreibung` + 铸型 A/B/C 位置 + `Aushebeschräge`），再推进 **C4（铸铁 GJL/GJS/GJV/GJM + 机床床身选材 + 伴随元素 Si/Mn/P/S/Mg + Fe-C 灰铸铁界限 + DIN 代号，结合 Anki 原卡）$\rightarrow$ 模块 D（摩擦学与成形基础计算，官方 Aufgabe 3）**。
+- 记录：[铸造C3真题与Anki快考](sessions/2026-12-06-0345-铸造C3真题与Anki快考.md)。
