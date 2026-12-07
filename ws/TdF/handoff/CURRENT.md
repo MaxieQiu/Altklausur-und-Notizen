@@ -255,3 +255,15 @@
 - **掌握度口径**：除 Chvorinov 球表面积经一次跨天复测外，C3-1/C3-2/C3-3 均为当场过关，尚非稳定独立掌握。
 - **下一步入口**：先 1 分钟复测 3 个易错点（`Wandreibung` + 铸型 A/B/C 位置 + `Aushebeschräge`），再推进 **C4（铸铁 GJL/GJS/GJV/GJM + 机床床身选材 + 伴随元素 Si/Mn/P/S/Mg + Fe-C 灰铸铁界限 + DIN 代号，结合 Anki 原卡）$\rightarrow$ 模块 D（摩擦学与成形基础计算，官方 Aufgabe 3）**。
 - 记录：[铸造C3真题与Anki快考](sessions/2026-12-06-0345-铸造C3真题与Anki快考.md)。
+
+## 2026-12-08 资料整理：旧考试资料归档、去重、Word 转 PDF 与阅读索引（非教学）
+
+- **用户要求**：新加入的一批 TdF/MM1 考试资料全部读取、写入读取结果、删减重复文件、Word 全部转 PDF。
+- **本批 TdF 已读取 10 份 PDF + 1 份 docx**；新增独立考次 3 个：SoSe 2017（`tdf_17ss_ol_protokoll.pdf`）、WiSe 17/18（`tdf_17ws_ol_protokoll_1.pdf` 回忆 + `tdf_17ws_ol_protokoll_2.pdf` **TdF II 课堂点名题清单 22 条，带 Skript 页码**）、WiSe 2025/26（最新）；另 `tdf_18ws_ol_protokoll_2.pdf` 是 WiSe 18/19 的第二个学生版本（与既有版本互补，同一考次不重复计频）。
+- **去重（删除前均校验）**：字节完全相同 5 份 `tdf_22ws_ol_protokoll_1/_2`、`tdf_21ws_ol_protokoll`、`tdf_19ws_ol_musterklausur`、`tdf_19ws_ml_musterklausur`；同文异格式 1 份 `tdf_18ws_ol_protokoll_1.pdf`（＝既有带文字层的 `WiSe 18_19 Gedächtnisprotokoll TdF.pdf`）。保留既有文件名，因其已被本 CURRENT 与多份 notes/sessions 引用。
+- **Word → PDF**：`GP TdF WiSe 2526.docx` 转换为 `GP TdF WiSe 2526.pdf`（3 页，`%PDF-` 与页面版式已核对），原 docx 已删除。
+- **新结论**：TdF 现有 **8 个考次/来源**（SS17、WS17/18、WS18/19、WS19/20 官方 40 分样卷、WS21/22、WS22/23、SS25、WS25/26）。最新 WS25/26 回忆显示 TdF I 为三个 Aufgabe（Urformen / Umformen / Wirtschaftlichkeit·Betrieb·Nachhaltigkeit）+ TdF II 一组跨模块简答题，并称 “TdF 2 部分更容易、可先做”。
+- **高频稳定项**：Tiefziehen、Walzen、Schleifen/Ra-Rz/Honen、Abtragen、Spanen、Beschichten 出现在 7/8 个考次；英文术语（ironing / rolling / roll forming）反复出现。
+- **最大缺口**：`vl/` 仍只有 TdF I 讲义，**TdF II（Trennen/Fügen/Beschichten/Stoffeigenschaften/Kunststoffe）讲义一份都没有**（TdF II 自 2026-12-08 开课）；TdF II 目前只能靠旧卷与课堂点名清单反推范围，不等于按课件核对过。
+- **完整索引**：[旧考试资料阅读索引](../notes/2026-12-08-旧考试资料阅读索引.md)；本次记录：[旧考试资料归档去重与阅读索引](sessions/2026-12-08-0250-旧考试资料归档去重与阅读索引.md)。
+- **教学状态不变**：本轮未讲章节、未做题、未提升掌握度；**下一步入口仍是 C4**（铸铁分类/床身选材/伴随元素/DIN 代号 → 模块 D）。建议正式接 C4 前，先用 `Musterklausur TdF1 PtU.pdf` 做一次 TdF I 限时整卷基线。
