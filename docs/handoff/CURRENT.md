@@ -1,6 +1,14 @@
 # 项目交接索引
 
-更新日期：2026-12-23
+更新日期：2026-12-29
+
+## 2026-12-29 收工：MM1 传感控制 30 分训练、TdF 11 份新资料归档与 WK3 停修
+
+- **选课窗口最终锁定 6 门**：用户明确确认本学期（WiSe 2026/27）**不再修读 WK3**（继 11-24 停修 GdD 后），现锁定 **第一批 4 门（TM3、SRT、MM1、TdF，2027-02-23 至 03-02）** + **第二批 2 门（PFM 03-09、TT 03-19）**。
+- **MM1 最新入口**：[ws/mm1/handoff/CURRENT.md](../../ws/mm1/handoff/CURRENT.md) — 全量实读全部 9 份考试/题库 PDF（含抓出 `_ml` 3 处勘误）；完成 2018 `Aufgabe 4–5`（Sensorik 10 P + Regelung 20 P）首轮教学并建闭卷速查卡 [Kapitel5-6-传感与控制闭卷速查.md](../../ws/mm1/notes/Kapitel5-6-传感与控制闭卷速查.md) 与零剧透原图集；按用户要求切入 `socratic-tutor` 巩固独立得分（当前 6 项子技能总评 **57%**：`S1–S4, S6` `3/5`、`S5` `2/5`），**下一步先批改已发出的 S5 RLC 回路题（$L\dot{i}+Ri+\frac{1}{C}\int i\,\text{d}t=u$）**，冲全项 `4/5` 后终测。
+- **TdF 最新入口**：[ws/TdF/handoff/CURRENT.md](../../ws/TdF/handoff/CURRENT.md) — 全量实读既有 11 份考料（确认 `tdf_17ws_ol_protokoll_2.pdf` 含完整 TdF II 讲义原图）+ 12 份新 PDF；跳过 1 份重复（`Musterklausur TdF1 PtU.pdf`），新增归档 **11 份**（`vl/` 5 份补齐 `4.8/4.10/4.11`、官方 26 页考纲 `Vorlesungsübersicht und Klausurhinweise.pdf` 与 TdF II 首份 `01b`；`ue/` 6 份 `Blatt 1–3` 题与解），SHA256 全验一致；无新教学，断点仍为 C4 铸铁 $\to$ Umformen / TdF II。
+- **WK3 最新入口**：[ws/wk3/handoff/CURRENT.md](../../ws/wk3/handoff/CURRENT.md) — 确认本学期不再修读，停止本学期跟进与待办提醒（未在线核验 TUCaN 退课/退考状态）。
+- 项目记录：[2026-12-29-2230-MM1传感控制教学TdF资料归档与WK3停修.md](sessions/2026-12-29-2230-MM1传感控制教学TdF资料归档与WK3停修.md)。其他课程（TM3、SRT、PFM、TT、GdD）无变动，各自入口保持原样。
 
 ## 2026-12-23 TM3 历年试卷全析、公式表拆页与第 1 站振动模块过关
 
@@ -241,7 +249,7 @@
 - 课程：Werkstoffkunde III；目录 `ws/wk3/`。
 - 最新状态：`ws/wk3/handoff/CURRENT.md`；历史记录：`ws/wk3/handoff/sessions/`。
 - 已完整读取并归档第一周 Kunststoffe；尚未无提示验证。
-- 下一步：10-21 09:30 至 10-28 23:59 选实验组，每组最多五人；先检查日期是否避开用户十二月离德期间。笔试时间未知。
+- **2026-12-29 状态更新**：用户明确确认本学期（WiSe 2026/27）不再修读 WK3，停止本学期跟进与实验待办提醒；既有资料保留供后续学期参考，未在线核验 TUCaN 退课/退考状态。
 
 ### Math 2
 

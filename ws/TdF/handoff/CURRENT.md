@@ -1,6 +1,19 @@
 # TdF 当前交接
 
-更新日期：2026-10-26
+更新日期：2026-12-29
+
+## 最新入口：2026-12-29 收工 — 旧卷全读与 11 份新讲义/习题归档（优先于下文旧状态）
+
+- **既有资料全量实读**：逐页实读全部 11 份既有考料，确认 `tdf_17ws_ol_protokoll_2.pdf`（13 页）含大量 TdF II 原版彩色图表、公式框与 22 条课堂点名考点，与 `GP TdF WiSe 2526.pdf` 高度重合（并抓出第 5 页顺铣印刷笔误）。
+- **12 份新 PDF 读取、去重与自动归档（Downloads 原件保留）**：
+  - 重复跳过 1 份：`Musterklausur TdF1 PtU.pdf`（SHA256 `1FAE124992B79D06…` 与仓库既有件逐字节一致）。
+  - 新增归入 `vl/` 5 份（SHA256 全验一致）：`4.8 Umformen - Umformung mit Wirkmedien.pdf`（补齐 `4.8` 缺口）、`4.10 Umformen - Biegeverfahren.pdf`、`4.11 Umformen - Grundlagen der Umformmaschinen.pdf`、`Vorlesungsübersicht und Klausurhinweise.pdf`（26 页官方考纲与 8 道例题评分标答）、`01b_Aktive-Pause-Trennen_Teil1_WS2026.pdf`（TdF II 首份本学期讲义入库）。
+  - 新增归入 `ue/` 6 份（SHA256 全验一致，填补 `ue/` 空白）：`Übungsaufgaben_Aufgabenblatt 1–3.pdf`（Blatt 2 已清理重复后缀）及 `Übungsaufgaben_Lösungsblatt 1–3.pdf`。
+- **新确认考试与评分红线**：联合考试确认 **2027-03-01 08:00–10:00**（无注明 `Prüfungsunfähigkeit` 的医生证明缺考记 `5,0`）；`Stribeckkurve` 横轴 $\eta v/\sigma_N$ 占 `0,5 P`、对数应变必须带正负号、选择题无理由不给分、考受力分类英文术语。
+- **掌握度与下一步入口**：本轮无 TdF 新教学回合，覆盖与掌握度不变；TdF 1 讲义与练习 1–3 已 100% 齐套，TdF II 仍缺主讲义 `01a` 及后续章节。下一步仍先 1 分钟复测 3 易错点（`Wandreibung` + 铸型 A/B/C + `Aushebeschräge`），再推进 **C4 铸铁 $\to$ 模块 D/E（Umformen + `Übung 1–3`）**，或基于 `tdf_17ws_ol_protokoll_2.pdf` + `01b` 启动 TdF II 高频 6 块快考。
+- **本次记录**：[2026-12-29-2230-TdF旧卷全读与11份新讲义习题归档.md](sessions/2026-12-29-2230-TdF旧卷全读与11份新讲义习题归档.md)。
+
+---
 
 ## 当前入口：2026-10-26 导论与Fabrikbetrieb暂停
 
