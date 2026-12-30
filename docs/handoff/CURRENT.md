@@ -2,6 +2,11 @@
 
 更新日期：2026-12-30
 
+## 2026-12-30 收工（TdF）：TdF II Weigold 论坛情报归档与 TdF 1 铸铁 C4-1 起步
+
+- **TdF 最新入口**：[ws/TdF/handoff/CURRENT.md](../../ws/TdF/handoff/CURRENT.md) — 公开检索 Studydrive 与 `Maschinenbauer-Forum`，归档上届 Prof. Weigold 课堂点名 18 项 TdF II 重点与课程资料链接至 [2026-12-30-TdF2-Weigold重点与论坛情报.md](../../ws/TdF/notes/2026-12-30-TdF2-Weigold重点与论坛情报.md)；实读 `01b`/`3.1.4`/`3.1.5`/`Übersicht_Gusseisen` 并排掉 Anki C4 卡片 2 处过时缺项（缺 `GJV` 及 `DIN-EN-1563` 的 `M/V`）；完成 TdF 1 **模块 C4-1（含碳量分界、铸铁 6 类字母密码、`DIN-EN-1563` 解码）** 讲解并发出随堂小测（尚未作答即收工，掌握度不变）。**下一步入口**：答 C4-1 小测 + 1 分钟复测 3 旧易错点 $\to$ 完成 C4-2 收官铸造模块 C $\to$ 转入 Umformen 与 `Übung 1–3`；资料待办：从 Moodle 补下 TdF II 主讲义（`01a`、`02` 等）并查录播。课程记录：[2026-12-30-0808-TdF2论坛Weigold情报与TdF1铸铁C4起步.md](../../ws/TdF/handoff/sessions/2026-12-30-0808-TdF2论坛Weigold情报与TdF1铸铁C4起步.md)。
+- 其他课程（MM1、TM3、SRT、PFM、TT、GdD、WK3）本轮无变动，各自入口保持原样。
+
 ## 2026-12-30 收工：MM1 传感与控制（30 分）全员 `4/5` 及闭卷终测高分过关
 
 - **MM1 最新入口**：[ws/mm1/handoff/CURRENT.md](../../ws/mm1/handoff/CURRENT.md) — 通过 `socratic-tutor` 逐项突破与间隔无提示复测，将 **Sensorik（10 P）+ Regelung（20 P）** 全部 6 项子技能（S1–S6）由 `57%` 拉升至 **全员 `4/5 * independent`（80%）**；随后完成 **30 分闭卷混合终测（6 题，全程无提示）实得 `25,5 / 30,0 P`（85%）**，正式结业（保守 `22–24 P` / 正常 `25–27 P` / 理想 `28–30 P`，已覆盖 MM1 及格线 48/120 分一半以上）。已增量更新闭卷速查卡 [Kapitel5-6-传感与控制闭卷速查.md](../../ws/mm1/notes/Kapitel5-6-传感与控制闭卷速查.md)；**下一步开攻 MM1 剩余三大 30 分块之一（`Aktorik` / `Mechanische Komponenten` / `Modellbildung`）**，或切第一批其他课程。课程记录：[2026-12-30-0737-MM1传感控制30分过关与闭卷终测.md](../../ws/mm1/handoff/sessions/2026-12-30-0737-MM1传感控制30分过关与闭卷终测.md)。

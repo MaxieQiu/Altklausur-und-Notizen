@@ -1,8 +1,23 @@
 # TdF 当前交接
 
-更新日期：2026-12-29
+更新日期：2026-12-30
 
-## 最新入口：2026-12-29 收工 — 旧卷全读与 11 份新讲义/习题归档（优先于下文旧状态）
+## 最新入口：2026-12-30 收工 — TdF II Weigold 论坛情报归档与 TdF 1 铸铁 C4-1 起步（优先于下文旧状态）
+
+- **外部情报归档（[2026-12-30-TdF2-Weigold重点与论坛情报.md](../notes/2026-12-30-TdF2-Weigold重点与论坛情报.md)）**：
+  - 检索 Studydrive TU Darmstadt 课程页（约 50 份资料，尚无 WiSe 26/27 新 Weigold `Hinweise`，已列出 4 份可登录后补充的 TdF II 整理链接）与 `Maschinenbauer-Forum` TdF 板块（提取 2026-02 热帖 **Prof. Weigold 上届课堂点名 18 项 TdF II 重点**，确认 TdF II 多学期未出新版 Skript）。
+  - 备考行动：检查 Moodle 是否有 TdF II 录播并下载本学期 TdF II 主讲义（`01a`、`02` 等）；考前 2–3 周复查机械系论坛新帖。
+- **本轮课件实读、Anki 排雷与教学覆盖**：
+  - 逐页实读 `01b_Aktive-Pause-Trennen_Teil1_WS2026.pdf`、`3.1.4`、`3.1.5`、`Übersicht_Gusseisen mit Übungen.pdf`，核对 Anki C4 卡片并排掉 2 处过时缺项（旧图缺 `GJV` 蠕墨铸铁及 `DIN-EN-1563` 中的 `M`/`V`）。
+  - 简要讲解 TdF II 切削三角度 `Der Schneidkeil`（未作答，用户要求先回 TdF 1）；回到 TdF 1 断点完成 **C4-1（含碳量分界、铸铁 6 类代号 `GJN/GJMW/GJMB/GJL/GJV/GJS`、`DIN-EN-1563` 解码）** 首轮讲解，已发出随堂小测（`Stahl`/`Gusseisen` 含碳量 + 解码 `EN-GJS-400-15`），**尚未作答即收工**。
+- **掌握度与下一步入口**：
+  - 本轮 C4-1 仅完成讲解、未作答，掌握度不变；此前 12-06 留下的 3 个待复测易错点（`Wandreibung` + 铸型 A/B/C + `Aushebeschräge`）仍保留。
+  - **下一步入口**：先答已发出的 **C4-1 小测** + 1 分钟复测 3 旧易错点 $\to$ 讲完 **C4-2（伴随元素 `Si/Mn/P/S/Mg` + 铸铁性能对比 + 机床床身选材）** 收官铸造模块 C $\to$ 转入 **模块 D/E（Umformen + `Übung 1–3`）**。
+- **本次记录**：[2026-12-30-0808-TdF2论坛Weigold情报与TdF1铸铁C4起步.md](sessions/2026-12-30-0808-TdF2论坛Weigold情报与TdF1铸铁C4起步.md)。
+
+---
+
+## 历史入口：2026-12-29 收工 — 旧卷全读与 11 份新讲义/习题归档
 
 - **既有资料全量实读**：逐页实读全部 11 份既有考料，确认 `tdf_17ws_ol_protokoll_2.pdf`（13 页）含大量 TdF II 原版彩色图表、公式框与 22 条课堂点名考点，与 `GP TdF WiSe 2526.pdf` 高度重合（并抓出第 5 页顺铣印刷笔误）。
 - **12 份新 PDF 读取、去重与自动归档（Downloads 原件保留）**：
@@ -10,8 +25,7 @@
   - 新增归入 `vl/` 5 份（SHA256 全验一致）：`4.8 Umformen - Umformung mit Wirkmedien.pdf`（补齐 `4.8` 缺口）、`4.10 Umformen - Biegeverfahren.pdf`、`4.11 Umformen - Grundlagen der Umformmaschinen.pdf`、`Vorlesungsübersicht und Klausurhinweise.pdf`（26 页官方考纲与 8 道例题评分标答）、`01b_Aktive-Pause-Trennen_Teil1_WS2026.pdf`（TdF II 首份本学期讲义入库）。
   - 新增归入 `ue/` 6 份（SHA256 全验一致，填补 `ue/` 空白）：`Übungsaufgaben_Aufgabenblatt 1–3.pdf`（Blatt 2 已清理重复后缀）及 `Übungsaufgaben_Lösungsblatt 1–3.pdf`。
 - **新确认考试与评分红线**：联合考试确认 **2027-03-01 08:00–10:00**（无注明 `Prüfungsunfähigkeit` 的医生证明缺考记 `5,0`）；`Stribeckkurve` 横轴 $\eta v/\sigma_N$ 占 `0,5 P`、对数应变必须带正负号、选择题无理由不给分、考受力分类英文术语。
-- **掌握度与下一步入口**：本轮无 TdF 新教学回合，覆盖与掌握度不变；TdF 1 讲义与练习 1–3 已 100% 齐套，TdF II 仍缺主讲义 `01a` 及后续章节。下一步仍先 1 分钟复测 3 易错点（`Wandreibung` + 铸型 A/B/C + `Aushebeschräge`），再推进 **C4 铸铁 $\to$ 模块 D/E（Umformen + `Übung 1–3`）**，或基于 `tdf_17ws_ol_protokoll_2.pdf` + `01b` 启动 TdF II 高频 6 块快考。
-- **本次记录**：[2026-12-29-2230-TdF旧卷全读与11份新讲义习题归档.md](sessions/2026-12-29-2230-TdF旧卷全读与11份新讲义习题归档.md)。
+- **当时记录**：[2026-12-29-2230-TdF旧卷全读与11份新讲义习题归档.md](sessions/2026-12-29-2230-TdF旧卷全读与11份新讲义习题归档.md)。
 
 ---
 
